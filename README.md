@@ -616,8 +616,8 @@ Cloud Deployment
 
 This makes the project suitable as a practical demonstration of an AI-powered application with a complete user-to-output workflow.
 
-```text
-live streamlit link:[Clickable Text](https://roommate-agreement-generators-55lg56mefgaur6jlcnkoww.streamlit.app)
+### Live Streamlit Link
+
+[(https://roommate-agreement-generators-55lg56mefgaur6jlcnkoww.streamlit.app)](https://roommate-agreement-generators-55lg56mefgaur6jlcnkoww.streamlit.app)
 
 
-```
